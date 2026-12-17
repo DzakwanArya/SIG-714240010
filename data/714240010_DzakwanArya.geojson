@@ -1,0 +1,1830 @@
+{
+  "type": "FeatureCollection",
+  "name": "714240010_DzakwanArya",
+  "metadata": {
+    "pembuat": "Dzakwan Arya",
+    "npm": "714240010",
+    "wilayah": "Kawasan ULBI, Bandung",
+    "catatan": "File ini dibuat sebagai sketsa GeoJSON dengan cakupan koordinat kampus yang sebanding dengan peta referensi. Geometri jalan dan tapak bangunan bukan hasil digitasi persis dari sumber; nama, posisi, dan batas harus diverifikasi melalui citra/survei sebelum dipakai sebagai data spasial faktual.",
+    "cakupan_referensi": {
+      "longitude_min": 107.575,
+      "longitude_max": 107.5765,
+      "latitude_min": -6.8745,
+      "latitude_max": -6.8723
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-01",
+        "nama_objek": "Jalur Kampus 01",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57506,
+            -6.8744
+          ],
+          [
+            107.575114,
+            -6.874372
+          ],
+          [
+            107.57518,
+            -6.87432
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-02",
+        "nama_objek": "Jalur Kampus 02",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575345,
+            -6.8744
+          ],
+          [
+            107.5754148,
+            -6.8744368
+          ],
+          [
+            107.5755,
+            -6.874295
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-03",
+        "nama_objek": "Jalur Kampus 03",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57563,
+            -6.8744
+          ],
+          [
+            107.5757155,
+            -6.8743545
+          ],
+          [
+            107.57582,
+            -6.87427
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-04",
+        "nama_objek": "Jalur Kampus 04",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575915,
+            -6.8744
+          ],
+          [
+            107.575969,
+            -6.8744543
+          ],
+          [
+            107.576035,
+            -6.874245
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-05",
+        "nama_objek": "Jalur Kampus 05",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5762,
+            -6.8744
+          ],
+          [
+            107.5762698,
+            -6.874372
+          ],
+          [
+            107.576355,
+            -6.87432
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-06",
+        "nama_objek": "Jalur Kampus 06",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57506,
+            -6.87388
+          ],
+          [
+            107.5751455,
+            -6.8739168
+          ],
+          [
+            107.57525,
+            -6.873775
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-07",
+        "nama_objek": "Jalur Kampus 07",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575345,
+            -6.87388
+          ],
+          [
+            107.575399,
+            -6.8738345
+          ],
+          [
+            107.575465,
+            -6.87375
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-08",
+        "nama_objek": "Jalur Kampus 08",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57563,
+            -6.87388
+          ],
+          [
+            107.5756997,
+            -6.8739343
+          ],
+          [
+            107.575785,
+            -6.873725
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-09",
+        "nama_objek": "Jalur Kampus 09",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575915,
+            -6.87388
+          ],
+          [
+            107.5760005,
+            -6.873852
+          ],
+          [
+            107.576105,
+            -6.8738
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-10",
+        "nama_objek": "Jalur Kampus 10",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5762,
+            -6.87388
+          ],
+          [
+            107.576254,
+            -6.8739168
+          ],
+          [
+            107.57632,
+            -6.873775
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-11",
+        "nama_objek": "Jalur Kampus 11",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57506,
+            -6.87336
+          ],
+          [
+            107.5751298,
+            -6.8733145
+          ],
+          [
+            107.575215,
+            -6.87323
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-12",
+        "nama_objek": "Jalur Kampus 12",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575345,
+            -6.87336
+          ],
+          [
+            107.5754305,
+            -6.8734143
+          ],
+          [
+            107.575535,
+            -6.873205
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-13",
+        "nama_objek": "Jalur Kampus 13",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57563,
+            -6.87336
+          ],
+          [
+            107.575684,
+            -6.873332
+          ],
+          [
+            107.57575,
+            -6.87328
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-14",
+        "nama_objek": "Jalur Kampus 14",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575915,
+            -6.87336
+          ],
+          [
+            107.5759848,
+            -6.8733968
+          ],
+          [
+            107.57607,
+            -6.873255
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-15",
+        "nama_objek": "Jalur Kampus 15",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5762,
+            -6.87336
+          ],
+          [
+            107.5762855,
+            -6.8733145
+          ],
+          [
+            107.57639,
+            -6.87323
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-16",
+        "nama_objek": "Jalur Kampus 16",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57506,
+            -6.87284
+          ],
+          [
+            107.575114,
+            -6.8728943
+          ],
+          [
+            107.57518,
+            -6.872685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-17",
+        "nama_objek": "Jalur Kampus 17",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575345,
+            -6.87284
+          ],
+          [
+            107.5754148,
+            -6.872812
+          ],
+          [
+            107.5755,
+            -6.87276
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-18",
+        "nama_objek": "Jalur Kampus 18",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.57563,
+            -6.87284
+          ],
+          [
+            107.5757155,
+            -6.8728768
+          ],
+          [
+            107.57582,
+            -6.872735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-19",
+        "nama_objek": "Jalur Kampus 19",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.575915,
+            -6.87284
+          ],
+          [
+            107.575969,
+            -6.8727945
+          ],
+          [
+            107.576035,
+            -6.87271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "JLN-20",
+        "nama_objek": "Jalur Kampus 20",
+        "kelas": "Jalur internal",
+        "sumber": "Sketsa pendekatan berdasarkan cakupan peta referensi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5762,
+            -6.87284
+          ],
+          [
+            107.5762698,
+            -6.8728943
+          ],
+          [
+            107.576355,
+            -6.872685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-01",
+        "nama_objek": "Area Bangunan 01",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575075,
+              -6.87434
+            ],
+            [
+              107.575225,
+              -6.87434
+            ],
+            [
+              107.575225,
+              -6.87422
+            ],
+            [
+              107.575075,
+              -6.87422
+            ],
+            [
+              107.575075,
+              -6.87434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-02",
+        "nama_objek": "Area Bangunan 02",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575292,
+              -6.874354
+            ],
+            [
+              107.575478,
+              -6.874354
+            ],
+            [
+              107.575478,
+              -6.874206
+            ],
+            [
+              107.575292,
+              -6.874206
+            ],
+            [
+              107.575292,
+              -6.874354
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-03",
+        "nama_objek": "Area Bangunan 03",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575509,
+              -6.874368
+            ],
+            [
+              107.575731,
+              -6.874368
+            ],
+            [
+              107.575731,
+              -6.874192
+            ],
+            [
+              107.575509,
+              -6.874192
+            ],
+            [
+              107.575509,
+              -6.874368
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-04",
+        "nama_objek": "Area Bangunan 04",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57578,
+              -6.874382
+            ],
+            [
+              107.57593,
+              -6.874382
+            ],
+            [
+              107.57593,
+              -6.874178
+            ],
+            [
+              107.57578,
+              -6.874178
+            ],
+            [
+              107.57578,
+              -6.874382
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-05",
+        "nama_objek": "Area Bangunan 05",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575997,
+              -6.87434
+            ],
+            [
+              107.576183,
+              -6.87434
+            ],
+            [
+              107.576183,
+              -6.87422
+            ],
+            [
+              107.575997,
+              -6.87422
+            ],
+            [
+              107.575997,
+              -6.87434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-06",
+        "nama_objek": "Area Bangunan 06",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576214,
+              -6.874354
+            ],
+            [
+              107.576436,
+              -6.874354
+            ],
+            [
+              107.576436,
+              -6.874206
+            ],
+            [
+              107.576214,
+              -6.874206
+            ],
+            [
+              107.576214,
+              -6.874354
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-07",
+        "nama_objek": "Area Bangunan 07",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57511,
+              -6.873908
+            ],
+            [
+              107.57526,
+              -6.873908
+            ],
+            [
+              107.57526,
+              -6.873732
+            ],
+            [
+              107.57511,
+              -6.873732
+            ],
+            [
+              107.57511,
+              -6.873908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-08",
+        "nama_objek": "Area Bangunan 08",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575327,
+              -6.873922
+            ],
+            [
+              107.575513,
+              -6.873922
+            ],
+            [
+              107.575513,
+              -6.873718
+            ],
+            [
+              107.575327,
+              -6.873718
+            ],
+            [
+              107.575327,
+              -6.873922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-09",
+        "nama_objek": "Area Bangunan 09",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575544,
+              -6.87388
+            ],
+            [
+              107.575766,
+              -6.87388
+            ],
+            [
+              107.575766,
+              -6.87376
+            ],
+            [
+              107.575544,
+              -6.87376
+            ],
+            [
+              107.575544,
+              -6.87388
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-10",
+        "nama_objek": "Area Bangunan 10",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575815,
+              -6.873894
+            ],
+            [
+              107.575965,
+              -6.873894
+            ],
+            [
+              107.575965,
+              -6.873746
+            ],
+            [
+              107.575815,
+              -6.873746
+            ],
+            [
+              107.575815,
+              -6.873894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-11",
+        "nama_objek": "Area Bangunan 11",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576032,
+              -6.873908
+            ],
+            [
+              107.576218,
+              -6.873908
+            ],
+            [
+              107.576218,
+              -6.873732
+            ],
+            [
+              107.576032,
+              -6.873732
+            ],
+            [
+              107.576032,
+              -6.873908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-12",
+        "nama_objek": "Area Bangunan 12",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576249,
+              -6.873922
+            ],
+            [
+              107.576471,
+              -6.873922
+            ],
+            [
+              107.576471,
+              -6.873718
+            ],
+            [
+              107.576249,
+              -6.873718
+            ],
+            [
+              107.576249,
+              -6.873922
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-13",
+        "nama_objek": "Area Bangunan 13",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575075,
+              -6.87342
+            ],
+            [
+              107.575225,
+              -6.87342
+            ],
+            [
+              107.575225,
+              -6.8733
+            ],
+            [
+              107.575075,
+              -6.8733
+            ],
+            [
+              107.575075,
+              -6.87342
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-14",
+        "nama_objek": "Area Bangunan 14",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575292,
+              -6.873434
+            ],
+            [
+              107.575478,
+              -6.873434
+            ],
+            [
+              107.575478,
+              -6.873286
+            ],
+            [
+              107.575292,
+              -6.873286
+            ],
+            [
+              107.575292,
+              -6.873434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-15",
+        "nama_objek": "Area Bangunan 15",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575509,
+              -6.873448
+            ],
+            [
+              107.575731,
+              -6.873448
+            ],
+            [
+              107.575731,
+              -6.873272
+            ],
+            [
+              107.575509,
+              -6.873272
+            ],
+            [
+              107.575509,
+              -6.873448
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-16",
+        "nama_objek": "Area Bangunan 16",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57578,
+              -6.873462
+            ],
+            [
+              107.57593,
+              -6.873462
+            ],
+            [
+              107.57593,
+              -6.873258
+            ],
+            [
+              107.57578,
+              -6.873258
+            ],
+            [
+              107.57578,
+              -6.873462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-17",
+        "nama_objek": "Area Bangunan 17",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575997,
+              -6.87342
+            ],
+            [
+              107.576183,
+              -6.87342
+            ],
+            [
+              107.576183,
+              -6.8733
+            ],
+            [
+              107.575997,
+              -6.8733
+            ],
+            [
+              107.575997,
+              -6.87342
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-18",
+        "nama_objek": "Area Bangunan 18",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576214,
+              -6.873434
+            ],
+            [
+              107.576436,
+              -6.873434
+            ],
+            [
+              107.576436,
+              -6.873286
+            ],
+            [
+              107.576214,
+              -6.873286
+            ],
+            [
+              107.576214,
+              -6.873434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-19",
+        "nama_objek": "Area Bangunan 19",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.57511,
+              -6.872988
+            ],
+            [
+              107.57526,
+              -6.872988
+            ],
+            [
+              107.57526,
+              -6.872812
+            ],
+            [
+              107.57511,
+              -6.872812
+            ],
+            [
+              107.57511,
+              -6.872988
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-20",
+        "nama_objek": "Area Bangunan 20",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575327,
+              -6.873002
+            ],
+            [
+              107.575513,
+              -6.873002
+            ],
+            [
+              107.575513,
+              -6.872798
+            ],
+            [
+              107.575327,
+              -6.872798
+            ],
+            [
+              107.575327,
+              -6.873002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-21",
+        "nama_objek": "Area Bangunan 21",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575544,
+              -6.87296
+            ],
+            [
+              107.575766,
+              -6.87296
+            ],
+            [
+              107.575766,
+              -6.87284
+            ],
+            [
+              107.575544,
+              -6.87284
+            ],
+            [
+              107.575544,
+              -6.87296
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-22",
+        "nama_objek": "Area Bangunan 22",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575815,
+              -6.872974
+            ],
+            [
+              107.575965,
+              -6.872974
+            ],
+            [
+              107.575965,
+              -6.872826
+            ],
+            [
+              107.575815,
+              -6.872826
+            ],
+            [
+              107.575815,
+              -6.872974
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-23",
+        "nama_objek": "Area Bangunan 23",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576032,
+              -6.872988
+            ],
+            [
+              107.576218,
+              -6.872988
+            ],
+            [
+              107.576218,
+              -6.872812
+            ],
+            [
+              107.576032,
+              -6.872812
+            ],
+            [
+              107.576032,
+              -6.872988
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-24",
+        "nama_objek": "Area Bangunan 24",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.576249,
+              -6.873002
+            ],
+            [
+              107.576471,
+              -6.873002
+            ],
+            [
+              107.576471,
+              -6.872798
+            ],
+            [
+              107.576249,
+              -6.872798
+            ],
+            [
+              107.576249,
+              -6.873002
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-25",
+        "nama_objek": "Area Bangunan 25",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575075,
+              -6.8725
+            ],
+            [
+              107.575225,
+              -6.8725
+            ],
+            [
+              107.575225,
+              -6.87238
+            ],
+            [
+              107.575075,
+              -6.87238
+            ],
+            [
+              107.575075,
+              -6.8725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-26",
+        "nama_objek": "Area Bangunan 26",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575292,
+              -6.872514
+            ],
+            [
+              107.575478,
+              -6.872514
+            ],
+            [
+              107.575478,
+              -6.872366
+            ],
+            [
+              107.575292,
+              -6.872366
+            ],
+            [
+              107.575292,
+              -6.872514
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "BGN-27",
+        "nama_objek": "Area Bangunan 27",
+        "kategori": "Tapak bangunan",
+        "sumber": "Sketsa pendekatan; nama dan batas perlu verifikasi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.575509,
+              -6.872528
+            ],
+            [
+              107.575731,
+              -6.872528
+            ],
+            [
+              107.575731,
+              -6.872352
+            ],
+            [
+              107.575509,
+              -6.872352
+            ],
+            [
+              107.575509,
+              -6.872528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-01",
+        "nama_objek": "Titik Referensi 01",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57512,
+          -6.87434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-02",
+        "nama_objek": "Titik Referensi 02",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57542,
+          -6.87434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-03",
+        "nama_objek": "Titik Referensi 03",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57572,
+          -6.87434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-04",
+        "nama_objek": "Titik Referensi 04",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57602,
+          -6.87434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-05",
+        "nama_objek": "Titik Referensi 05",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57632,
+          -6.87434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-06",
+        "nama_objek": "Titik Referensi 06",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57512,
+          -6.87381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-07",
+        "nama_objek": "Titik Referensi 07",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57542,
+          -6.87381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-08",
+        "nama_objek": "Titik Referensi 08",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57572,
+          -6.87381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-09",
+        "nama_objek": "Titik Referensi 09",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57602,
+          -6.87381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-10",
+        "nama_objek": "Titik Referensi 10",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57632,
+          -6.87381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-11",
+        "nama_objek": "Titik Referensi 11",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57512,
+          -6.87328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-12",
+        "nama_objek": "Titik Referensi 12",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57542,
+          -6.87328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-13",
+        "nama_objek": "Titik Referensi 13",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57572,
+          -6.87328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-14",
+        "nama_objek": "Titik Referensi 14",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57602,
+          -6.87328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-15",
+        "nama_objek": "Titik Referensi 15",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57632,
+          -6.87328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-16",
+        "nama_objek": "Titik Referensi 16",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57512,
+          -6.87275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-17",
+        "nama_objek": "Titik Referensi 17",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57542,
+          -6.87275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-18",
+        "nama_objek": "Titik Referensi 18",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57572,
+          -6.87275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-19",
+        "nama_objek": "Titik Referensi 19",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57602,
+          -6.87275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "kode": "LOC-20",
+        "nama_objek": "Titik Referensi 20",
+        "kategori": "Lokasi kampus",
+        "sumber": "Titik ilustratif; bukan POI terverifikasi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.57632,
+          -6.87275
+        ]
+      }
+    }
+  ]
+}

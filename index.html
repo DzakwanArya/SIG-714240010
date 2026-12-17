@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Peta interaktif kawasan kampus ULBI oleh Dzakwan Arya.">
+  <title>Peta Kawasan ULBI | Dzakwan Arya</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">DA</div>
+    <div><p class="eyebrow">GEOJSON CAMPUS EXPLORER</p><h1>Peta Kawasan Kampus ULBI</h1></div>
+    <div class="author">Dzakwan Arya · 714240010</div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="intro">
+        <p class="eyebrow">DASHBOARD SISTEM INFORMASI GEOGRAFIS</p>
+        <h2>Jelajahi kawasan ULBI</h2>
+        <p>Visualisasi fasilitas, jalur, dan zona kampus menggunakan data GeoJSON.</p>
+      </section>
+      <section class="stats">
+        <article class="stat road"><b id="road-count">0</b><span>Jalur</span></article>
+        <article class="stat building"><b id="building-count">0</b><span>Area bangunan</span></article>
+        <article class="stat point"><b id="point-count">0</b><span>Lokasi</span></article>
+      </section>
+      <section class="panel">
+        <h3>Lapisan peta</h3>
+        <label class="layer"><span class="swatch road-swatch"></span><span><b>Jalur / Jalan</b><small>LineString</small></span><input id="toggle-roads" type="checkbox" checked></label>
+        <label class="layer"><span class="swatch building-swatch"></span><span><b>Area / Bangunan</b><small>Polygon</small></span><input id="toggle-buildings" type="checkbox" checked></label>
+        <label class="layer"><span class="swatch point-swatch"></span><span><b>Lokasi</b><small>Point</small></span><input id="toggle-points" type="checkbox" checked></label>
+      </section>
+      <section class="panel tips">
+        <h3>Petunjuk penggunaan</h3>
+        <ul><li>Geser peta untuk berpindah area.</li><li>Gunakan tombol + dan − untuk zoom.</li><li>Klik objek untuk melihat atribut GeoJSON.</li><li>Gunakan pilihan lapisan untuk menyaring objek.</li></ul>
+      </section>
+      <p class="note"><b>Catatan data</b><br>Data GeoJSON ini merupakan bahan pemetaan konseptual. Koordinat, nama objek, dan batas area perlu diverifikasi melalui survei atau digitasi lapangan sebelum digunakan sebagai data ukur resmi.</p>
+    </aside>
+    <section class="map-card">
+      <div class="toolbar"><div><span class="online"></span><b>Peta interaktif</b><small>OpenStreetMap · CrootJS</small></div><button id="fit-button">Tampilkan semua data</button></div>
+      <div id="map" aria-label="Peta interaktif kawasan ULBI"></div>
+      <div class="legend"><span><i class="line-key"></i> Jalur</span><span><i class="polygon-key"></i> Area</span><span><i class="point-key"></i> Lokasi</span><small>© OpenStreetMap contributors</small></div>
+    </section>
+  </main>
+  <footer>Dibuat oleh Dzakwan Arya · NPM 714240010 · GeoJSON Explorer</footer>
+</body>
+</html>
